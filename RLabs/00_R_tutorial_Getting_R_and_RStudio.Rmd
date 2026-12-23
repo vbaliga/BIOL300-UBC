@@ -22,20 +22,18 @@ Analysis of Biological Data*. The rest of the labs can be found
 ------------------------------------------------------------------------
 
 For these labs, you will need two apps on your computer: R and RStudio.
-Both are free, available to download without charge from the
-web. This setup requires a laptop or desktop computer; RStudio is not
+Both are free. This setup requires a laptop or desktop computer; RStudio is not
 natively supported on Chromebooks or iPads/tablets. 
 
-You are encouraged to 
-use your own laptop. If you don't have a laptop, you are welcome to use any
-of the desktop computers available in 2004 Biological Sciences during BIOL 300
-tutorial times (please consult your section's TA).
+You are encouraged to use your own laptop. If you don't have a laptop, you are
+welcome to use any of the desktop computers available in 2004 Biological
+Sciences during BIOL 300 tutorial times (consult your section's TA).
 
-Advanced users are permitted to use VS Code or Positron, but note that
-these apps are not fully endorsed by us. You may need to adapt
-instructions and/or troubleshoot IDE-related problems on your own. See
-the sections at the end of this page for more information about using VS
-Code or Positron in BIOL 300.
+If you are familiar with VS Code or Positron you may use them instead of RStudio
+, but note that these apps are not fully endorsed by us. You will need to adapt
+instructions and/or troubleshoot app-related problems on your own. See the
+sections at the end of this page for more information about using VS Code or
+Positron in BIOL 300.
 
 <br>
 
@@ -94,7 +92,9 @@ ABDLabs](ABDLabs.zip). **After you download this `.zip` file, first
 ensure that you move it outside of your computer's `Downloads` folder**.
 Keeping this within the Downloads problem often causes permission errors
 and other bugs. Most BIOL 300 students end up moving `ABDLabs.zip` to
-the Desktop. After moving the `.zip` file, unzip it. It should then open
+the Desktop. 
+
+After moving the `.zip` file, unzip it. It should then open
 a folder called `ABDLabs`. Windows users: please be sure to fully unzip
 the entire file and not just open the zip file, as this can cause
 problems; the best practice is to right-click on it and choose "Extract
@@ -126,7 +126,7 @@ environment for all submitted work.
 
 # Support for VS Code or Positron
 
-*These labs are designed around RStudio, but we permit usage of Visual
+*These labs are designed around RStudio, but we permit using Visual
 Studio Code (VS Code) or Positron for those who are already familiar
 with these apps. If you are not familiar with ether VS Code or Positron,
 use RStudio for these labs and don't worry about what is written below.*
@@ -168,11 +168,8 @@ used throughout the labs work correctly.
 
 ## Using R in Positron
 
-Positron and RStudio are developed by the same company: Posit. Positron
-combines features of RStudio and VS Code into a modern interface that
-supports R, Python, Quarto, and other tools. Because Positron is still
-under active development, some features may behave differently than they
-do in RStudio.
+Because Positron is still under active development, some features may behave
+differently than they do in RStudio.
 
 The `.Rproj` file included in the `ABDLabs` folder is intended
 for use with RStudio. Positron can still work with projects that contain
