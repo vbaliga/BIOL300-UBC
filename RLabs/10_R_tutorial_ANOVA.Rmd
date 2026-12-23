@@ -24,7 +24,7 @@ Analysis of Biological Data*. The rest of the labs can be found
 
 <br>
 
-# Learning outcomes
+# Learning objectives
 
 - Use R to perform analysis of variance (ANOVA) to compare the means of
   multiple groups.

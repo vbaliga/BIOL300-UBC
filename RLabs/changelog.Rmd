@@ -27,11 +27,14 @@ not require answer-key updates. Check with Vikram if unsure.
 
 ## Key changes
 - Ironing out small issues discovered in 2026W1, in prep for 2026W2
+- All "Learning Outcomes" retitled to "Learing Objectives" because outcomes
+aren't directly evaluated here.
+- Fix several broken links and wording ambiguities
 
 ## Site materials developed with
 
-- R version 4.6.1 (2026-06-24) -- "Happy Hop"
-- RStudio 2026.08.1+195 "Yellow Yarrow" Release 
+- R version 4.6.2 (2026-10-29) -- "Diversified Portfolio"
+- RStudio 2026.12.1+304 "Parrot Balsam" Release
 - `rmarkdown` 2.31
 
 ## R packages used in labs

@@ -24,7 +24,7 @@ Analysis of Biological Data*. The rest of the labs can be found
 
 <br>
 
-# Learning outcomes
+# Learning objectives
 
 - Use strip charts, multiple histograms, and violin plots to view a
   numerical variable by group
@@ -67,7 +67,7 @@ Also, we will be using `ggplot()` to make some graphs, so make sure that
 packages within `tidyverse`.) We also will need functions from the
 package `car`, so let's load that as well. (If you don't have `car`, you
 may need to [install the
-package](R_tutorial_Intro_to_R_2.html#expanding_r’s_capabilities).)
+package](02_R_tutorial_Tabular_data.html#Installing_packages).)
 
 ```{r}
 library(tidyverse)
@@ -374,7 +374,7 @@ other words, its actual Type I error rate is close to the stated
 significance level: alpha).
 
 Open a browser and load the applet at
-<http://shiney.zoology.ubc.ca/whitlock/RobustnessOfT/>
+<https://shiney.zoology.ubc.ca/whitlock/RobustnessOfT/>
 
 This applet will simulate *t*-tests from random samples from two
 populations, and it lets you specify the true parameters of those

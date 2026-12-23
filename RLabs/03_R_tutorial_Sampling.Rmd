@@ -32,7 +32,7 @@ Analysis of Biological Data*. The rest of the labs can be found
 
 <br>
 
-# Learning outcomes
+# Learning objectives
 
 - Explore the importance of random sampling
 

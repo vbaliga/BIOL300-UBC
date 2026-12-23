@@ -574,8 +574,8 @@ document.addEventListener("DOMContentLoaded", function() {
 The Analysis of Biological Data<em>. The rest of the labs can be found
 <a href="index.html">here</a>.</em></p>
 <p><br></p>
-<div id="learning-outcomes" class="section level1">
-<h1>Learning outcomes</h1>
+<div id="learning-objectives" class="section level1">
+<h1>Learning objectives</h1>
 <ul>
 <li><p>Visualize properties of the normal distribution.</p></li>
 <li><p>Understand the Central Limit Theorem.</p></li>
@@ -681,9 +681,9 @@ distribution</p></li>
 numbers drawn from a normal distribution with mean 13 and standard
 deviation 4:</p>
 <div class="sourceCode" id="cb6"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" tabindex="-1"></a><span class="fu">rnorm</span>(<span class="at">n =</span> <span class="dv">20</span>, <span class="at">mean =</span> <span class="dv">13</span>, <span class="at">sd =</span> <span class="dv">4</span>)</span></code></pre></div>
-<pre><code>##  [1] 14.647986 13.867070 10.154256  9.457686 11.682759 16.542251 13.888580
-##  [8] 14.337532 11.163238 14.137410 16.663821 19.586389 12.772499 10.059905
-## [15]  8.870848 11.964045 15.601140  6.658883  6.836692 17.143941</code></pre>
+<pre><code>##  [1]  4.850077 11.109417  6.110275  9.841935 13.510989 16.569360  9.189478
+##  [8] 12.352585  9.325696 13.410614 16.232745  1.864444 14.510490 13.968332
+## [15]  6.813066 18.288931 13.899096 18.822464 13.794221 13.093210</code></pre>
 <p>Let’s look at a QQ plot generated from 100 numbers randomly drawn
 from a normal distribution:</p>
 <div class="sourceCode" id="cb8"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" tabindex="-1"></a>normal_vector <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(<span class="at">n =</span> <span class="dv">100</span>, <span class="at">mean =</span> <span class="dv">13</span>, <span class="at">sd =</span> <span class="dv">4</span>)</span>

@@ -22,7 +22,7 @@ Analysis of Biological Data*. The rest of the labs can be found
 
 <br>
 
-# Learning outcomes
+# Learning objectives
 
 - Investigate sampling error; see that larger samples have less sampling
   error.
@@ -392,9 +392,9 @@ confidence interval of the mean?
 siblings". Add 1 to this to find the mean number of children per family
 in the class.
 
-a.  The mean number of offspring per family a few decades ago was
-    about 2. Is the value for this class similar, greater, or smaller?
-    If different, think of reasons for the difference.
+a.  The mean number of offspring per family twenty years ago was almost
+    exactly 2. Is the value for the class exactly 2.0, or greater or 
+    smaller? If different from 2.0, think of reasons for the difference.
 
 b.  Are the families represented in this class systematically different
     from the population at large? Is there a potential sampling bias?

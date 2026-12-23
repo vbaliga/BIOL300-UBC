@@ -23,7 +23,7 @@ Analysis of Biological Data*. The rest of the labs can be found
 
 <br>
 
-# Learning outcomes
+# Learning objectives
 
 - Visualize properties of the normal distribution.
 
