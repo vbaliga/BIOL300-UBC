@@ -137,7 +137,7 @@ set of 5 random numbers this way, just once. Use these resulting numbers
 to tell you which 5 shells to include in your sample.
 
 A relatively easy way to do this is to store the random numbers in a
-named vector, and then used that named vector to index from the full
+named vector, and then use that named vector to index from the full
 population data:
 
 ```{r}
@@ -189,7 +189,7 @@ The function is called `mean_from_a_sample()`, and it is written below.
 Paste this full command into the R console and hit return. Make sure you
 copy the whole function, including the closing curly bracket }. The
 comment on each line within the function will give you a step-by-step
-understaning of how it works.
+understanding of how it works.
 
 ```{r}
 mean_from_a_sample <- function(datalist,sample_size) {
@@ -209,7 +209,7 @@ Environment:
 Call this function by entering:
 
 ```{r eval=FALSE}
-> mean_from_a_sample(population_data$length, sample_size  = 5)
+mean_from_a_sample(population_data$length, sample_size  = 5)
 ```
 
 where `population_data` is the list of all the lengths of the shells

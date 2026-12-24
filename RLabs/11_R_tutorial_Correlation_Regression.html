@@ -611,7 +611,7 @@ file:</p>
 <span id="cb1-3"><a href="#cb1-3" tabindex="-1"></a>    <span class="at">stringsAsFactors =</span> <span class="cn">TRUE</span></span>
 <span id="cb1-4"><a href="#cb1-4" tabindex="-1"></a>  )</span></code></pre></div>
 <p>Before we go further, it is wise to plot a scatterplot to view the
-relationship of the two variables. (See Lab 3.)</p>
+relationship of the two variables. (See Lab 4.)</p>
 <div class="sourceCode" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span>
 <span id="cb2-2"><a href="#cb2-2" tabindex="-1"></a><span class="fu">ggplot</span>(guppyData, </span>
 <span id="cb2-3"><a href="#cb2-3" tabindex="-1"></a>       <span class="fu">aes</span>(<span class="at">x =</span> fatherOrnamentation, </span>
@@ -781,16 +781,16 @@ edges of the shaded area represent the confidence bands, indicating the
 95% confidence intervals for the mean of the Y-variable (son’s
 attractiveness) at each value of the X-variable (father’s
 ornamentation). If you want a plot without this confidence interval, add
-the argument <code>se = FALSE</code> to the <code>gm_smooth()</code>
+the argument <code>se = FALSE</code> to the <code>geom_smooth()</code>
 function, as in <code>geom_smooth(method = lm, se = FALSE)</code>.</p>
 <p><br></p>
 </div>
 <div id="residual-plots" class="section level2">
 <h2>Residual plots</h2>
 <p>To check that the assumptions of regression apply for your data set,
-it is can be really helpful to look at a residual plot. A residual is
-the difference between the actual value of the <em>y</em> variable and
-the predicted value based on the regression line.</p>
+it can be really helpful to look at a residual plot. A residual is the
+difference between the actual value of the <em>y</em> variable and the
+predicted value based on the regression line.</p>
 <p><br></p>
 <div id="residuals" class="section level3">
 <h3><code>residuals()</code></h3>
@@ -882,13 +882,13 @@ but it might also contain mistakes. Be sure to make corrections to the
 code as needed.</p>
 <p><code>telereg &lt;- lm(father_telomere_length ~ offspring_telomere_length)</code></p></li>
 </ol>
-<p><br> 4. Opfer and Segler (2007) asked second- and fourth-grade school
-children to mark on a number line where a given number would fall. Each
-child was given a drawing of a number line with two ends marked at 0 and
-1000, and was then asked to make an X on that line where a number, for
-example 150, should be placed. They asked each child to place several
-different numbers on the number lines, each on a fresh new piece of
-paper.</p>
+<p><br> 4. Opfer and Siegler (2007) asked second- and fourth-grade
+school children to mark on a number line where a given number would
+fall. Each child was given a drawing of a number line with two ends
+marked at 0 and 1000, and was then asked to make an X on that line where
+a number, for example 150, should be placed. They asked each child to
+place several different numbers on the number lines, each on a fresh new
+piece of paper.</p>
 <p><img src="formula_summaries/number%20line.png" /></p>
 <p>The researchers then measured the placement of each mark on a linear
 scale. The results, averaged over all 93 kids for each group, are given

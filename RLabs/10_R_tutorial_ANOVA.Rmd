@@ -61,7 +61,7 @@ titanicData <-
 ```
 
 Let’s first look at the data to get a sense of how well it fits the
-assumptions of ANOVA. Multiple histogram are useful for this purpose. As
+assumptions of ANOVA. Multiple histograms are useful for this purpose. As
 we saw in the last lab, we can use `ggplot()` and facets to make this
 plot:
 
@@ -77,7 +77,7 @@ would be appropriate.
 
 To confirm these visual impressions, it would be useful to construct a
 table of the means and standard deviations of each group. There are
-numerous ways to do this in R, but one of the neatest is to the
+numerous ways to do this in R, but one of the neatest is use to the
 `group_by()` function from the package `dplyr`. This package is among
 those contained in the metapackage `tidyverse`, so we should already be
 good to go.
@@ -134,7 +134,7 @@ summarize(titanic_by_passenger_class,
 
 As input, we give the name of the grouped table created by `group_by()`
 and the function we want to apply to each group. In this case we used
-`mean(age, na.rm=TRUE)`. `group_mean`” is a name we give to that summary
+`mean(age, na.rm=TRUE)`. `group_mean` is a name we give to that summary
 variable (it could have been any name we wanted). The output is a tibble
 that includes the names of the groups being summarized.
 
@@ -238,7 +238,7 @@ class compared to the 1st passenger class) and calculates a 95%
 confidence interval for the difference between the corresponding
 population means. (`lwr` and `upr` correspond to the lower and upper
 bounds of that confidence interval for the difference in means.)
-Finally, it give the *P*-value from a test of the null hypothesis of no
+Finally, it gives the *P*-value from a test of the null hypothesis of no
 difference between the means (the column headed with `p adj`). In the
 case of the Titanic data, *P* is less than 0.05 in all pairs, and we
 therefore reject every null hypothesis. We conclude that the population
@@ -309,7 +309,7 @@ d.  Use ANOVA to test for a difference between host species in the mean
     contain mistakes. Be sure to correct any mistakes in the code or just
     write your own code if you'd prefer. Once you
     have successfully performed an ANOVA, what is your conclusion about
-    the mean size of egggs across species?
+    the mean size of eggs across species?
     
     `cuckoo_lm <- anova(egg_length ~ host_species, data = cuckoo)`
 
@@ -361,7 +361,7 @@ disease. To test this idea they sampled from three groups of fruit
 flies: one "normal", one with a mutation in the timing gene *tim01*, and
 one group that had the *tim01* mutant in a heterozygous state. They
 exposed these flies to a dangerous bacteria, *Streptococcus pneumoniae*,
-and measured how long the flies lived afterwards, in days. The date file
+and measured how long the flies lived afterwards, in days. The data file
 `circadian mutant health.csv` shows some of their data.
 
 a.  Plot a histogram of each of the three groups. Do these data match

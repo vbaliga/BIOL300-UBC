@@ -676,7 +676,7 @@ will allow you to create a data table directly:</p>
 </div>
 <div id="mosaic-plots" class="section level2">
 <h2>Mosaic plots</h2>
-<p>We learned in Lab 3 how to show associations between categorical
+<p>We learned in Lab 4 how to show associations between categorical
 variables like this using grouped bar graphs. The mosaic plot is another
 graphical technique for showing the association between two categorical
 variables. Here, each combination of the variables is represented by a
@@ -781,7 +781,7 @@ no problem meeting this assumption. Therefore, it is appropriate to do a
 <span class="math inline">\(\chi^2\)</span> contingency test. Just give
 a frequency table as input to the <code>chisq.test()</code> function to
 do this test. We’ve added the option <code>correct = FALSE</code> to
-tell R to not do a Yate’s correction, which can be overly
+tell R to not do a Yates’ correction, which can be overly
 conservative.</p>
 <div class="sourceCode" id="cb20"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb20-1"><a href="#cb20-1" tabindex="-1"></a><span class="fu">chisq.test</span>(sex_survive_table, <span class="at">correct=</span><span class="cn">FALSE</span>)</span></code></pre></div>
 <pre><code>## 
@@ -819,9 +819,9 @@ frequency table as input.</p>
 ## odds ratio 
 ##   9.792284</code></pre>
 <p>Here there is little uncertainty about the presence of an association
-between sex and survival; the <em>P</em>-value is less that 2.2 x
-10<sup>-16</sup>. (This strange value is the smallest number that can be
-recorded using the default numerical precision in R.)</p>
+between sex and survival; the <em>P</em>-value is less than 2.2 x
+10<sup>-16</sup>. (This strange value is the smallest number that R will
+show.)</p>
 <p>Also given in the output here is information about the estimate of
 the odds ratio and its 95% confidence interval.</p>
 <p>Unlike the version of Fisher’s test described in the text,
@@ -1047,7 +1047,7 @@ crawl on hands and knees, some belly crawl commando-style, and some
 shuffle around on their bottoms.</p>
 <p>A group of researchers decided to ask whether the name
 “Shufflebottom” might be associated with a propensity to bottom-shuffle.
-To test this, the compared the frequency of bottom-shufflers among
+To test this, they compared the frequency of bottom-shufflers among
 infants with the last name “Shufflebottom” to the frequency of infants
 named “Walker”. (By the way, this study, like all others in these labs,
 is real. See Fox et al. 2002.)</p>

@@ -681,9 +681,9 @@ distribution</p></li>
 numbers drawn from a normal distribution with mean 13 and standard
 deviation 4:</p>
 <div class="sourceCode" id="cb6"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" tabindex="-1"></a><span class="fu">rnorm</span>(<span class="at">n =</span> <span class="dv">20</span>, <span class="at">mean =</span> <span class="dv">13</span>, <span class="at">sd =</span> <span class="dv">4</span>)</span></code></pre></div>
-<pre><code>##  [1] 10.389674 18.884324  2.435946 21.108353  8.951106 12.416427  9.600010
-##  [8] 14.428202 19.427153 11.778592  3.825390 13.480848 12.330183 20.889423
-## [15] 13.754562 14.817079  6.829475 10.276386 16.696463 13.227709</code></pre>
+<pre><code>##  [1] 12.520872 10.697789 13.419581  8.631634 13.977319  9.093500 11.598541
+##  [8]  6.812873  9.425681  8.845077  9.567427 19.114592 15.316713 19.205591
+## [15] 13.287795 16.941160  7.874673 10.411696  9.856955 13.462319</code></pre>
 <p>Let’s look at a QQ plot generated from 100 numbers randomly drawn
 from a normal distribution:</p>
 <div class="sourceCode" id="cb8"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" tabindex="-1"></a>normal_vector <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(<span class="at">n =</span> <span class="dv">100</span>, <span class="at">mean =</span> <span class="dv">13</span>, <span class="at">sd =</span> <span class="dv">4</span>)</span>
@@ -700,7 +700,7 @@ kinds of results you might get.</p>
 <p>When data are not normally distributed, the dots in the quantile plot
 will not follow a straight line, even approximately. For example, here
 is a histogram and a QQ plot for the population size of various
-counties, from the data in countries.csv. These data are very skewed to
+countries, from the data in countries.csv. These data are very skewed to
 the right, and do not follow a normal distribution at all.</p>
 <p><img src="formula_summaries/hist%20of%20pop%20size.png" /> <img
 src="formula_summaries/qqplot%20of%20pop%20size.png" /></p>
@@ -829,8 +829,8 @@ in Question 2, but now set <em>n</em> = 250.) Do the graphs and QQ plots
 from these larger samples look more like the normal expectations than
 the smaller sample you already did? Why do you think that this is?</p>
 <p><br> 4. In 1898, Hermon Bumpus collected house sparrows that had been
-caught in a severe winter storm in Chicago. He made several measurements
-on these sparrows, and his data are in <code>bumpus.csv</code>.</p>
+caught in a severe winter storm. He made several measurements on these
+sparrows, and his data are in <code>bumpus.csv</code>.</p>
 <p>Bumpus used these data to observe differences between the birds that
 survived and those that died from the storm. This became one of the
 first direct and quantitative observations of natural selection on
@@ -847,12 +847,12 @@ the fit of these data to a normal distribution?</p></li>
 <li><p>Calculate the mean of total length and a 95% confidence interval
 for this mean. (hint: You may want to refer back to Lab 5.)</p></li>
 </ol>
-<p><br> 5. The dataset <code>fingerlengths.csv</code> has data from
-previous BIOL 300 students on the the ratio of the lengths of index
-finger over ring finger. This is called the 2D:4D ratio, where the 2D
-refers to second digit and 4D means fourth digit.</p>
+<p><br> 5. The dataset <code>fingerLengths.csv</code> has data from
+previous BIOL 300 students on the ratio of the lengths of index finger
+over ring finger. This is called the 2D:4D ratio, where the 2D refers to
+second digit and 4D means fourth digit.</p>
 <p><img src="formula_summaries/2d4d.png" /></p>
-<p>It turns out—bizarrely—that this 2D:4D ratio is a measure of the
+<p>It turns out—bizarrely—that this 2D:4D ratio is a proxy for the
 amount of testosterone that a fetus is exposed to during gestation. Next
 week we’ll test whether that corresponds to differences for males and
 females. For this week, we’ll estimate the 2D:4D ratio, and ask whether

@@ -608,9 +608,9 @@ several passengers. Let’s look at it. Import the Titanic data set:</p>
 <p>Have R print out the list of the <code>age</code> variable, which you
 can do easily by just typing its name:</p>
 <div class="sourceCode" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" tabindex="-1"></a>titanicData<span class="sc">$</span>age</span></code></pre></div>
-<p>If you look through the results, you will see that most individuals
-have numbers in this list, but some have <code>NA</code>. These
-<code>NA</code>s are the people for which we do not have age
+<p>If you look through the results, you will see that many individuals
+have numbers in this list, but many have <code>NA</code>. These
+<code>NA</code>s are the people for whom we do not have age
 information.</p>
 <p>By the way, the <code>titanic.csv</code> file simply has nothing in
 the places where there is missing data. When R loaded it, it replaced
@@ -651,8 +651,8 @@ including <code>median()</code>, as we shall see next.</p>
 <div id="median" class="section level3">
 <h3><code>median()</code></h3>
 <p>The median of a series of numbers is the “middle” number – half of
-the numbers in the list are greater the median and half are below it. It
-can be calculated in R by using <code>median()</code>.</p>
+the numbers in the list are greater than the median and half are below
+it. It can be calculated in R by using <code>median()</code>.</p>
 <div class="sourceCode" id="cb7"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" tabindex="-1"></a><span class="fu">median</span>(titanicData<span class="sc">$</span>age, <span class="at">na.rm =</span> <span class="cn">TRUE</span>)</span></code></pre></div>
 <pre><code>## [1] 30</code></pre>
 <p><br></p>
@@ -756,7 +756,7 @@ interval.</p>
 age in the <code>titanicData</code> data set is from about 30.0 to 32.3.
 R also tells us that it used a 95% confidence level for its calculation.
 (The confidence interval is not so useful in this case, because we
-actually have information for nearly all the individuals on the
+actually have information for many of the individuals on the
 Titanic.)</p>
 <p>To calculate confidence intervals with a different level of
 confidence, we can add the argument <code>conf.level</code> to the
@@ -814,7 +814,7 @@ intervals get wider, narrower, or stay the same?</p></li>
 from Lab 1 from all BIOL 300 students. Import that data set into R again
 (see Canvas if you need to download it again). Remember that these data
 were collected using measuring tapes based in inches, but the activity
-asked for the measurements in centimenters.</p>
+asked for the measurements in centimeters.</p>
 <ol style="list-style-type: lower-alpha">
 <li>Plot the distribution of height in the class. Describe the shape of
 the distribution. Is it symmetric or strongly skewed? Is it unimodal or

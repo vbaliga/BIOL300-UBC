@@ -12,7 +12,7 @@ output:
 <hr>
 
 Materials on this site were developed with: R version 4.6.1 (2026-06-24)
--- "Happy Hop". We generally encourage students to install
+and later versions. We generally encourage students to install
 the most recent version of R that is compatible with their laptop, with
 the hope that most laptops can support R version \>= 4.1.0.
 

@@ -662,8 +662,8 @@ information. One key element that we will be looking for is the
 0.03088. This is the <em>P</em>-value that corresponds to a two-tailed
 test.</p>
 <p>The <code>binom.test()</code> function also gives an estimate of the
-proportion of successes (in this case 0.7777778). (It also gives an
-approximate 95% confidence interval for the proportion using a
+proportion of successes (in this case 0.7777778). (It also gives a 95%
+confidence interval for the proportion using a
 <strong>different</strong> method than the Agresti-Coull method that we
 recommend.)</p>
 <p><br></p>
@@ -876,8 +876,8 @@ E.g., <code>9:21</code> means “9 through 21”.</p>
 <p>Here is a table of the expected frequencies for these new combined
 categories, for both the observed and expected, summing over all the
 possibilities within each of these groupings. (E.g., the expected
-frequency for the category “0 or 1” is the sum of 1.128324 and
-4.750244.)</p>
+frequency for the category “0 or 1” is the sum of 1.12773 and
+4.748338.)</p>
 <table>
 <thead>
 <tr class="header">
@@ -945,8 +945,8 @@ class="math inline">\(\chi^2\)</span> test statistic using
 <code>chisq.test()$statistic</code>.</p>
 <p>We give it first the list of observed values, then the expected
 values as <code>p</code>. Because we are giving the list of expected
-frequencies rather the expected probabilities, we need to give it the
-option <code>rescale.p = TRUE</code>. Finally, by adding
+frequencies rather than the expected probabilities, we need to give it
+the option <code>rescale.p = TRUE</code>. Finally, by adding
 <code>$statistic</code> at the end, R will only give us the <span
 class="math inline">\(\chi^2\)</span> value as output. (We don’t yet
 want the full results of the test because R does not know to correct for

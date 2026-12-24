@@ -35,7 +35,7 @@ Analysis of Biological Data*. The rest of the labs can be found
 - Test for a difference between the means of two groups using the
   2-sample *t*-test in R.
 
-- Calculate a 95% confidence for a mean difference (paired data) and the
+- Calculate a 95% confidence interval for a mean difference (paired data) and the
   difference between means of two groups (2 independent samples of
   data).
 
@@ -67,7 +67,7 @@ Also, we will be using `ggplot()` to make some graphs, so make sure that
 packages within `tidyverse`.) We also will need functions from the
 package `car`, so let's load that as well. (If you don't have `car`, you
 may need to [install the
-package](02_R_tutorial_Tabular_data.html#Installing_packages).)
+package](02_R_tutorial_Tabular_data.html#installing-packages).)
 
 ```{r}
 library(tidyverse)
@@ -81,7 +81,7 @@ library(car)
 A strip chart is a graphical technique to show the values of a numerical
 variable for all individuals according to their groups in a reasonably
 concise graph. Each individual is represented by a dot. To prevent
-nearby data points FROM obscuring each other, typically a strip chart
+nearby data points from obscuring each other, typically a strip chart
 adds “jitter”. That is, a little random variation is added to nudge each
 point to one side or the other to make it individually more visible.
 
@@ -93,11 +93,12 @@ In R, one can make strip charts with `ggplot()` using the geom function
 `geom_jitter()`. In the command below, we specify `x = survive` to
 indicate the categorical (group) variable and `y = age` to specify the
 numerical variable. If we want more or less jitter, we could use a
-larger or smaller value than 0.05 in the option `position_jitter(0.05)`.
+larger or smaller value than 0.05 in the option 
+`position_jitter(width = 0.05, height = 0)`.
 
 ```{r warning=FALSE}
 ggplot(titanicData, aes(x = survive, y = age)) +
-  geom_jitter(position = position_jitter(0.05)) +
+  geom_jitter(position = position_jitter(width = 0.05, height = 0)) +
   theme_minimal()
 ```
 
@@ -225,7 +226,7 @@ that it makes the `age ~ survive` formula more compact and readable
 (which can be an issue when formulas get more complicated).
 
 The output from `t.test()` gives a lot of information, which is probably
-mainly self-explanatory. The title it tells us that it did a Two Sample
+mainly self-explanatory. The title tells us that it did a Two Sample
 *t*-test as we requested. The output gives us the test statistic *t*,
 the degrees of freedom for the test (`df`), and the *P*-value for the
 test of equal population means (which in this case is *P* = 0.044).
@@ -430,7 +431,7 @@ deviations and sample size as in the last paragraph, but click the
 button at the top left by “Welch’s”. This will tell the simulation to
 use Welch’s *t*-test instead.
 
-c.  Does Welch’s *t*-test result in a Type I error rate that is much
+d.  Does Welch’s *t*-test result in a Type I error rate that is much
     closer to alpha?
 
 <br> 2. In 1898, Hermon Bumpus collected data on one of the first

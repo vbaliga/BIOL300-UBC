@@ -191,7 +191,7 @@ bottom is clicked, and then click the “Install” button at bottom right.
 ![](formula_summaries/Install_tidyverse.png){width="480"}
 
 Installing an R package only needs to be done once on a given computer.
-If installed correctly, the package will permanently available from that
+If installed correctly, the package will permanently be available from that
 point forward (though it will need to be loaded).
 
 <br>
@@ -245,8 +245,8 @@ later.
 
 For these labs, the best way to set your working directory is to start R
 and Rstudio by clicking on the `ABDLabs.Rproj` file in the `ABDLabs`
-directory. This will automatically load the needed packages and set the
-working directory to this folder.
+directory. This will automatically set the working directory to the correct
+folder.
 
 You can also manually set the working directory from RStudio’s menu via
 `Session → Set Working Directory → Choose Directory…`. This will open a
@@ -257,14 +257,14 @@ BIOL 300 labs, use `ABDLabs` as your working directory.
 
 ## Reading a file
 
-In these labs, we have saved the data in a comma-separated variable
+In these labs, we have saved the data in a comma-separated values
 (CSV) format. All files in this format ought to have `.csv` as the end
 of their file name. A CSV file is a plain text file, easily read by a
 wide variety of programs. Each row in the file (besides the first row)
 is the data for a given individual, and for each individual each
 variable is listed in the same order, separated by commas. It’s
-important to note that you can’t have commas elsewhere in the file; they
-function as the separators.
+important to note that you should avoid having commas elsewhere in the file; 
+they function as the separators.
 
 The first row of a CSV file should be a “header” row, which gives the
 names of each variable, again separated by commas.
@@ -463,7 +463,7 @@ one for each individual in the data set.
 ### Indexing
 
 "Indexing" means selecting specific parts of objects. In [Lab
-1](01_R_tutorial_Intro_to_R.html#Vectors), we used square brackets `[ ]`
+1](01_R_tutorial_Intro_to_R.html#vectors), we used square brackets `[ ]`
 to look at specific elements within a vector.
 
 Data frames and tibbles are often described by how many rows and columns
@@ -604,12 +604,13 @@ the first lines of code in each R script you write for BIOL 300.
 <br> 2. In Lab 1, Question 1, you and your fellow students may have
 recorded information about yourselves. You will now use
 the data from all of these sheets to create a `.csv` file in
-Excel or Google Sheets. Include all of seven of the variables for each of
+Excel or Google Sheets. Include all seven variables for each of
 the individuals in the data sheets. Be sure to use variable names that
 are 1) legal in R and 2) intelligible to another person who may
 encounter the file (remember that `snake_case` or `camelCase` are
 preferred conventions). If any data are missing (e.g., the person chose to
-not record a value), leave the corresponding cell blank. Save the data as a `.csv` file in the `DataForLabs` folder on your computer with the file name
+not record a value), leave the corresponding cell blank. Save the data as a 
+`.csv` file in the `DataForLabs` folder on your computer with the file name
 `Lab01_section_measurements.csv`.
 
 a.  Prepare a text file which describes each of the variables in the
@@ -645,7 +646,7 @@ c.  Using the output of `summary()`, how many countries are from Asia in
     this data set?
 
 d.  What kinds of variables (i.e., categorical or numerical) are
-    `continents`, `cell_phone_subscriptions_per_100_people_2012`,
+    `continent`, `cell_phone_subscriptions_per_100_people_2012`,
     `total_population_in_thousands_2015` and
     `fines_for_tobacco_advertising_2014`? (Don't go by their variable
     names – look at the data in the summary results to decide.)

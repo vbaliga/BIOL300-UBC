@@ -145,7 +145,7 @@ sex_survive_table_direct
 
 ## Mosaic plots
 
-We learned in Lab 3 how to show associations between categorical
+We learned in Lab 4 how to show associations between categorical
 variables like this using grouped bar graphs. The mosaic plot is another
 graphical technique for showing the association between two categorical
 variables. Here, each combination of the variables is represented by a
@@ -264,7 +264,7 @@ In this case all the expected values are greater than 5, so we have no
 problem meeting this assumption. Therefore, it is appropriate to do a
 $\chi^2$ contingency test. Just give a frequency table as input to the
 `chisq.test()` function to do this test. We’ve added the option
-`correct = FALSE` to tell R to not do a Yate’s correction, which can be
+`correct = FALSE` to tell R to not do a Yates' correction, which can be
 overly conservative.
 
 ```{r}
@@ -294,9 +294,8 @@ fisher.test(sex_survive_table)
 ```
 
 Here there is little uncertainty about the presence of an association
-between sex and survival; the *P*-value is less that 2.2 x 10^-16^.
-(This strange value is the smallest number that can be recorded using
-the default numerical precision in R.)
+between sex and survival; the *P*-value is less than 2.2 x 10^-16^.
+(This strange value is the smallest number that R will show.)
 
 Also given in the output here is information about the estimate of the
 odds ratio and its 95% confidence interval.
@@ -536,7 +535,7 @@ shuffle around on their bottoms.
 
 A group of researchers decided to ask whether the name "Shufflebottom"
 might be associated with a propensity to bottom-shuffle. To test this,
-the compared the frequency of bottom-shufflers among infants with the
+they compared the frequency of bottom-shufflers among infants with the
 last name "Shufflebottom" to the frequency of infants named "Walker".
 (By the way, this study, like all others in these labs, is real. See Fox
 et al. 2002.)

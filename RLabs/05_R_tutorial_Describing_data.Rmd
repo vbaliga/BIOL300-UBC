@@ -70,9 +70,9 @@ by just typing its name:
 titanicData$age
 ```
 
-If you look through the results, you will see that most individuals have
-numbers in this list, but some have `NA`. These `NA`s are the people for
-which we do not have age information.
+If you look through the results, you will see that many individuals have
+numbers in this list, but many have `NA`. These `NA`s are the people for
+whom we do not have age information.
 
 By the way, the `titanic.csv` file simply has nothing in the places
 where there is missing data. When R loaded it, it replaced the empty
@@ -124,7 +124,7 @@ about 31.2.
 ### `median()`
 
 The median of a series of numbers is the “middle” number – half of the
-numbers in the list are greater the median and half are below it. It can
+numbers in the list are greater than the median and half are below it. It can
 be calculated in R by using `median()`.
 
 ```{r}
@@ -249,7 +249,7 @@ As the result above shows, the 95% confidence interval of the mean of
 age in the `titanicData` data set is from about 30.0 to 32.3. R also
 tells us that it used a 95% confidence level for its calculation. (The
 confidence interval is not so useful in this case, because we actually
-have information for nearly all the individuals on the Titanic.)
+have information for many of the individuals on the Titanic.)
 
 To calculate confidence intervals with a different level of confidence,
 we can add the argument `conf.level` to the `t.test()` function. For
@@ -308,7 +308,7 @@ b.  When you switched to using a 99% confidence interval, did the
 Lab 1 from all BIOL 300 students. Import that data set into R again (see 
 Canvas if you need to download it again). Remember that these data were
 collected using measuring tapes based in inches, but the activity asked 
-for the measurements in centimenters. 
+for the measurements in centimeters. 
 
 a.  Plot the distribution of height in the class. Describe the shape of
     the distribution. Is it symmetric or strongly skewed? Is it unimodal

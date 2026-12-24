@@ -124,7 +124,7 @@ information. One key element that we will be looking for is the
 is the *P*-value that corresponds to a two-tailed test.
 
 The `binom.test()` function also gives an estimate of the proportion of
-successes (in this case 0.7777778). (It also gives an approximate 95%
+successes (in this case 0.7777778). (It also gives a 95%
 confidence interval for the proportion using a **different** method than
 the Agresti-Coull method that we recommend.)
 
@@ -359,8 +359,8 @@ expected_combined
 Here is a table of the expected frequencies for these new combined
 categories, for both the observed and expected, summing over all the
 possibilities within each of these groupings. (E.g., the expected
-frequency for the category “0 or 1” is the sum of 1.128324 and
-4.750244.)
+frequency for the category “0 or 1” is the sum of 1.12773 and
+4.748338.)
 
 | Number of extinctions | Expected  | Observed |
 |-----------------------|-----------|----------|
@@ -394,7 +394,7 @@ From these we can calculate the $\chi^2$ test statistic using
 
 We give it first the list of observed values, then the expected values
 as `p`. Because we are giving the list of expected frequencies rather
-the expected probabilities, we need to give it the option
+than the expected probabilities, we need to give it the option
 `rescale.p = TRUE`. Finally, by adding `$statistic` at the end, R will
 only give us the $\chi^2$ value as output. (We don’t yet want the full
 results of the test because R does not know to correct for the reduction

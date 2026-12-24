@@ -73,7 +73,7 @@ guppyData <-
 ```
 
 Before we go further, it is wise to plot a scatterplot to view the
-relationship of the two variables. (See Lab 3.)
+relationship of the two variables. (See Lab 4.)
 
 ```{r message=FALSE, warning=FALSE}
 library(tidyverse)
@@ -231,7 +231,7 @@ of the shaded area represent the confidence bands, indicating the 95%
 confidence intervals for the mean of the Y-variable (son’s
 attractiveness) at each value of the X-variable (father’s
 ornamentation). If you want a plot without this confidence interval, add
-the argument `se = FALSE` to the `gm_smooth()` function, as in
+the argument `se = FALSE` to the `geom_smooth()` function, as in
 `geom_smooth(method = lm, se = FALSE)`.
 
 <br>
@@ -239,7 +239,7 @@ the argument `se = FALSE` to the `gm_smooth()` function, as in
 ## Residual plots
 
 To check that the assumptions of regression apply for your data set, it
-is can be really helpful to look at a residual plot. A residual is the
+can be really helpful to look at a residual plot. A residual is the
 difference between the actual value of the *y* variable and the
 predicted value based on the regression line.
 
@@ -350,7 +350,7 @@ c.  Estimate an equation that predicts the offspring telomere length
     
     `telereg <- lm(father_telomere_length ~ offspring_telomere_length)`
 
-<br> 4. Opfer and Segler (2007) asked second- and fourth-grade school
+<br> 4. Opfer and Siegler (2007) asked second- and fourth-grade school
 children to mark on a number line where a given number would fall. Each
 child was given a drawing of a number line with two ends marked at 0 and
 1000, and was then asked to make an X on that line where a number, for

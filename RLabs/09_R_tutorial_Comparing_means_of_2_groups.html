@@ -583,9 +583,9 @@ numerical variable by group</p></li>
 means with paired data</p></li>
 <li><p>Test for a difference between the means of two groups using the
 2-sample <em>t</em>-test in R.</p></li>
-<li><p>Calculate a 95% confidence for a mean difference (paired data)
-and the difference between means of two groups (2 independent samples of
-data).</p></li>
+<li><p>Calculate a 95% confidence interval for a mean difference (paired
+data) and the difference between means of two groups (2 independent
+samples of data).</p></li>
 <li><p>Compare the variances of two groups using Levene’s test.</p></li>
 </ul>
 <p><br></p>
@@ -608,7 +608,7 @@ make sure that <code>tidyverse</code> has been loaded. (Remember that
 <code>tidyverse</code>.) We also will need functions from the package
 <code>car</code>, so let’s load that as well. (If you don’t have
 <code>car</code>, you may need to <a
-href="02_R_tutorial_Tabular_data.html#Installing_packages">install the
+href="02_R_tutorial_Tabular_data.html#installing-packages">install the
 package</a>.)</p>
 <div class="sourceCode" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span>
 <span id="cb2-2"><a href="#cb2-2" tabindex="-1"></a><span class="fu">library</span>(car)</span></code></pre></div>
@@ -627,7 +627,7 @@ package</a>.)</p>
 <p>A strip chart is a graphical technique to show the values of a
 numerical variable for all individuals according to their groups in a
 reasonably concise graph. Each individual is represented by a dot. To
-prevent nearby data points FROM obscuring each other, typically a strip
+prevent nearby data points from obscuring each other, typically a strip
 chart adds “jitter”. That is, a little random variation is added to
 nudge each point to one side or the other to make it individually more
 visible.</p>
@@ -639,9 +639,10 @@ geom function <code>geom_jitter()</code>. In the command below, we
 specify <code>x = survive</code> to indicate the categorical (group)
 variable and <code>y = age</code> to specify the numerical variable. If
 we want more or less jitter, we could use a larger or smaller value than
-0.05 in the option <code>position_jitter(0.05)</code>.</p>
+0.05 in the option
+<code>position_jitter(width = 0.05, height = 0)</code>.</p>
 <div class="sourceCode" id="cb7"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" tabindex="-1"></a><span class="fu">ggplot</span>(titanicData, <span class="fu">aes</span>(<span class="at">x =</span> survive, <span class="at">y =</span> age)) <span class="sc">+</span></span>
-<span id="cb7-2"><a href="#cb7-2" tabindex="-1"></a>  <span class="fu">geom_jitter</span>(<span class="at">position =</span> <span class="fu">position_jitter</span>(<span class="fl">0.05</span>)) <span class="sc">+</span></span>
+<span id="cb7-2"><a href="#cb7-2" tabindex="-1"></a>  <span class="fu">geom_jitter</span>(<span class="at">position =</span> <span class="fu">position_jitter</span>(<span class="at">width =</span> <span class="fl">0.05</span>, <span class="at">height =</span> <span class="dv">0</span>)) <span class="sc">+</span></span>
 <span id="cb7-3"><a href="#cb7-3" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code></pre></div>
 <p><img src="09_R_tutorial_Comparing_means_of_2_groups_files/figure-html/unnamed-chunk-3-1.png" alt="" width="672" /></p>
 <p>One can see from this strip chart that there is a weak tendency for
@@ -770,7 +771,7 @@ argument is that it makes the <code>age ~ survive</code> formula more
 compact and readable (which can be an issue when formulas get more
 complicated).</p>
 <p>The output from <code>t.test()</code> gives a lot of information,
-which is probably mainly self-explanatory. The title it tells us that it
+which is probably mainly self-explanatory. The title tells us that it
 did a Two Sample <em>t</em>-test as we requested. The output gives us
 the test statistic <em>t</em>, the degrees of freedom for the test
 (<code>df</code>), and the <em>P</em>-value for the test of equal
@@ -979,7 +980,7 @@ lower, or about the same as your observation in part a?</li>
 sample size as in the last paragraph, but click the button at the top
 left by “Welch’s”. This will tell the simulation to use Welch’s
 <em>t</em>-test instead.</p>
-<ol start="3" style="list-style-type: lower-alpha">
+<ol start="4" style="list-style-type: lower-alpha">
 <li>Does Welch’s <em>t</em>-test result in a Type I error rate that is
 much closer to alpha?</li>
 </ol>

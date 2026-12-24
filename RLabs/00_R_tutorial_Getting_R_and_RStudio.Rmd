@@ -47,7 +47,7 @@ entitled "Download and Install R".
 
 **Macs** -- If you have a Mac, you will likely first need to install
 XQuartz from <https://www.xquartz.org>. After it downloads, click on the
-`.dmg` file that appears in your downloads folder, and then form the
+`.dmg` file that appears in your downloads folder, and then from the
 folder that opens, click on the `XQuartz.pkg` file. Follow the
 installation instructions in the new window that opens.
 
@@ -58,7 +58,7 @@ one. Once the `.pkg` file has downloaded fully, open it and follow
 instructions on screen.
 
 **Windows** -- After choosing Windows from the CRAN page, click on the
-first link for labeled “base”. Then click on the large top link
+first link labeled “base”. Then click on the large top link
 “Download R-X.Y.Z for Windows”. Run the `.exe` file that downloads.
 
 <br>
@@ -90,7 +90,7 @@ A `.zip` file for BIOL 300 that contains all the data sets, R scripts,
 and some other features can be downloaded in a [folder called
 ABDLabs](ABDLabs.zip). **After you download this `.zip` file, first
 ensure that you move it outside of your computer's `Downloads` folder**.
-Keeping this within the Downloads problem often causes permission errors
+Keeping this within the Downloads folder often causes permission errors
 and other bugs. Most BIOL 300 students end up moving `ABDLabs.zip` to
 the Desktop. 
 
@@ -128,7 +128,7 @@ environment for all submitted work.
 
 *These labs are designed around RStudio, but we permit using Visual
 Studio Code (VS Code) or Positron for those who are already familiar
-with these apps. If you are not familiar with ether VS Code or Positron,
+with these apps. If you are not familiar with either VS Code or Positron,
 use RStudio for these labs and don't worry about what is written below.*
 
 The BIOL 300 instructional team only officially supports RStudio for our

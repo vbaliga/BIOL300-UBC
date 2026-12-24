@@ -771,8 +771,9 @@ near the bottom is clicked, and then click the “Install” button at
 bottom right.</p>
 <p><img src="formula_summaries/Install_tidyverse.png" width="480" /></p>
 <p>Installing an R package only needs to be done once on a given
-computer. If installed correctly, the package will permanently available
-from that point forward (though it will need to be loaded).</p>
+computer. If installed correctly, the package will permanently be
+available from that point forward (though it will need to be
+loaded).</p>
 <p><br></p>
 </div>
 <div id="loading-a-package" class="section level2">
@@ -828,8 +829,8 @@ directory to look for files at the beginning of a session, to minimize
 typing later.</p>
 <p>For these labs, the best way to set your working directory is to
 start R and Rstudio by clicking on the <code>ABDLabs.Rproj</code> file
-in the <code>ABDLabs</code> directory. This will automatically load the
-needed packages and set the working directory to this folder.</p>
+in the <code>ABDLabs</code> directory. This will automatically set the
+working directory to the correct folder.</p>
 <p>You can also manually set the working directory from RStudio’s menu
 via <code>Session → Set Working Directory → Choose Directory…</code>.
 This will open a dialog box that will let you find and select the
@@ -839,14 +840,14 @@ working directory.</p>
 </div>
 <div id="reading-a-file" class="section level2">
 <h2>Reading a file</h2>
-<p>In these labs, we have saved the data in a comma-separated variable
+<p>In these labs, we have saved the data in a comma-separated values
 (CSV) format. All files in this format ought to have <code>.csv</code>
 as the end of their file name. A CSV file is a plain text file, easily
 read by a wide variety of programs. Each row in the file (besides the
 first row) is the data for a given individual, and for each individual
 each variable is listed in the same order, separated by commas. It’s
-important to note that you can’t have commas elsewhere in the file; they
-function as the separators.</p>
+important to note that you should avoid having commas elsewhere in the
+file; they function as the separators.</p>
 <p>The first row of a CSV file should be a “header” row, which gives the
 names of each variable, again separated by commas.</p>
 <p><br></p>
@@ -1019,7 +1020,7 @@ age, one for each individual in the data set.</p>
 <div id="indexing" class="section level3">
 <h3>Indexing</h3>
 <p>“Indexing” means selecting specific parts of objects. In <a
-href="01_R_tutorial_Intro_to_R.html#Vectors">Lab 1</a>, we used square
+href="01_R_tutorial_Intro_to_R.html#vectors">Lab 1</a>, we used square
 brackets <code>[ ]</code> to look at specific elements within a
 vector.</p>
 <p>Data frames and tibbles are often described by how many rows and
@@ -1176,14 +1177,14 @@ each R script you write for BIOL 300.</p>
 <p><br> 2. In Lab 1, Question 1, you and your fellow students may have
 recorded information about yourselves. You will now use the data from
 all of these sheets to create a <code>.csv</code> file in Excel or
-Google Sheets. Include all of seven of the variables for each of the
-individuals in the data sheets. Be sure to use variable names that are
-1) legal in R and 2) intelligible to another person who may encounter
-the file (remember that <code>snake_case</code> or
-<code>camelCase</code> are preferred conventions). If any data are
-missing (e.g., the person chose to not record a value), leave the
-corresponding cell blank. Save the data as a <code>.csv</code> file in
-the <code>DataForLabs</code> folder on your computer with the file name
+Google Sheets. Include all seven variables for each of the individuals
+in the data sheets. Be sure to use variable names that are 1) legal in R
+and 2) intelligible to another person who may encounter the file
+(remember that <code>snake_case</code> or <code>camelCase</code> are
+preferred conventions). If any data are missing (e.g., the person chose
+to not record a value), leave the corresponding cell blank. Save the
+data as a <code>.csv</code> file in the <code>DataForLabs</code> folder
+on your computer with the file name
 <code>Lab01_section_measurements.csv</code>.</p>
 <ol style="list-style-type: lower-alpha">
 <li><p>Prepare a text file which describes each of the variables in the
@@ -1214,7 +1215,7 @@ data set. What are the first three variables?</p></li>
 <li><p>Using the output of <code>summary()</code>, how many countries
 are from Asia in this data set?</p></li>
 <li><p>What kinds of variables (i.e., categorical or numerical) are
-<code>continents</code>,
+<code>continent</code>,
 <code>cell_phone_subscriptions_per_100_people_2012</code>,
 <code>total_population_in_thousands_2015</code> and
 <code>fines_for_tobacco_advertising_2014</code>? (Don’t go by their

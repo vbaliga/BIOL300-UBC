@@ -174,7 +174,7 @@ results you might get.
 When data are not normally distributed, the dots in the quantile plot
 will not follow a straight line, even approximately. For example, here
 is a histogram and a QQ plot for the population size of various
-counties, from the data in countries.csv. These data are very skewed to
+countries, from the data in countries.csv. These data are very skewed to
 the right, and do not follow a normal distribution at all.
 
 ![](formula_summaries/hist%20of%20pop%20size.png)
@@ -320,7 +320,7 @@ these larger samples look more like the normal expectations than the
 smaller sample you already did? Why do you think that this is?
 
 <br> 4. In 1898, Hermon Bumpus collected house sparrows that had been
-caught in a severe winter storm in Chicago. He made several measurements
+caught in a severe winter storm. He made several measurements
 on these sparrows, and his data are in `bumpus.csv`.
 
 Bumpus used these data to observe differences between the birds that
@@ -341,14 +341,14 @@ b.  Plot a QQ plot for total length. Does the data fall approximately
 c.  Calculate the mean of total length and a 95% confidence interval for
     this mean. (hint: You may want to refer back to Lab 5.)
 
-<br> 5. The dataset `fingerlengths.csv` has data from previous BIOL 300
-students on the the ratio of the lengths of index finger over ring
+<br> 5. The dataset `fingerLengths.csv` has data from previous BIOL 300
+students on the ratio of the lengths of index finger over ring
 finger. This is called the 2D:4D ratio, where the 2D refers to second
 digit and 4D means fourth digit.
 
 ![](formula_summaries/2D4D.png)
 
-It turns out—bizarrely—that this 2D:4D ratio is a measure of the amount
+It turns out—bizarrely—that this 2D:4D ratio is a proxy for the amount
 of testosterone that a fetus is exposed to during gestation. Next week
 we'll test whether that corresponds to differences for males and
 females. For this week, we'll estimate the 2D:4D ratio, and ask whether

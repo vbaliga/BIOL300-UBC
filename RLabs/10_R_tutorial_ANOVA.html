@@ -602,9 +602,9 @@ classes differed in their mean age (a numerical variable).</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" tabindex="-1"></a>titanicData <span class="ot">&lt;-</span> </span>
 <span id="cb1-2"><a href="#cb1-2" tabindex="-1"></a>  <span class="fu">read.csv</span>(<span class="st">&quot;DataForLabs/titanic.csv&quot;</span>, <span class="at">stringsAsFactors =</span> <span class="cn">TRUE</span>)</span></code></pre></div>
 <p>Let’s first look at the data to get a sense of how well it fits the
-assumptions of ANOVA. Multiple histogram are useful for this purpose. As
-we saw in the last lab, we can use <code>ggplot()</code> and facets to
-make this plot:</p>
+assumptions of ANOVA. Multiple histograms are useful for this purpose.
+As we saw in the last lab, we can use <code>ggplot()</code> and facets
+to make this plot:</p>
 <div class="sourceCode" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span>
 <span id="cb2-2"><a href="#cb2-2" tabindex="-1"></a><span class="fu">ggplot</span>(titanicData, <span class="fu">aes</span>(<span class="at">x =</span> age)) <span class="sc">+</span>   </span>
 <span id="cb2-3"><a href="#cb2-3" tabindex="-1"></a>  <span class="fu">geom_histogram</span>() <span class="sc">+</span> </span>
@@ -614,7 +614,7 @@ make this plot:</p>
 ANOVA would be appropriate.</p>
 <p>To confirm these visual impressions, it would be useful to construct
 a table of the means and standard deviations of each group. There are
-numerous ways to do this in R, but one of the neatest is to the
+numerous ways to do this in R, but one of the neatest is use to the
 <code>group_by()</code> function from the package <code>dplyr</code>.
 This package is among those contained in the metapackage
 <code>tidyverse</code>, so we should already be good to go.</p>
@@ -686,7 +686,7 @@ we can use:</p>
 <p>As input, we give the name of the grouped table created by
 <code>group_by()</code> and the function we want to apply to each group.
 In this case we used <code>mean(age, na.rm=TRUE)</code>.
-<code>group_mean</code>” is a name we give to that summary variable (it
+<code>group_mean</code> is a name we give to that summary variable (it
 could have been any name we wanted). The output is a tibble that
 includes the names of the groups being summarized.</p>
 <p>We can give <code>summarize()</code> many summary functions at once,
@@ -796,7 +796,7 @@ passenger class compared to the 1st passenger class) and calculates a
 95% confidence interval for the difference between the corresponding
 population means. (<code>lwr</code> and <code>upr</code> correspond to
 the lower and upper bounds of that confidence interval for the
-difference in means.) Finally, it give the <em>P</em>-value from a test
+difference in means.) Finally, it gives the <em>P</em>-value from a test
 of the null hypothesis of no difference between the means (the column
 headed with <code>p adj</code>). In the case of the Titanic data,
 <em>P</em> is less than 0.05 in all pairs, and we therefore reject every
@@ -859,7 +859,7 @@ mean size of the cuckoo eggs in their nests. To get you started, the
 line of code below might help but might also contain mistakes. Be sure
 to correct any mistakes in the code or just write your own code if you’d
 prefer. Once you have successfully performed an ANOVA, what is your
-conclusion about the mean size of egggs across species?</p>
+conclusion about the mean size of eggs across species?</p>
 <p><code>cuckoo_lm &lt;- anova(egg_length ~ host_species, data = cuckoo)</code></p></li>
 <li><p>Assuming that ANOVA rejected the null hypotheses of no mean
 differences, use a Tukey-Kramer test to decide which pairs of host
@@ -908,7 +908,7 @@ flies: one “normal”, one with a mutation in the timing gene
 <em>tim01</em>, and one group that had the <em>tim01</em> mutant in a
 heterozygous state. They exposed these flies to a dangerous bacteria,
 <em>Streptococcus pneumoniae</em>, and measured how long the flies lived
-afterwards, in days. The date file
+afterwards, in days. The data file
 <code>circadian mutant health.csv</code> shows some of their data.</p>
 <ol style="list-style-type: lower-alpha">
 <li><p>Plot a histogram of each of the three groups. Do these data match

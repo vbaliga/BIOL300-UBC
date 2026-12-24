@@ -78,11 +78,10 @@ If you haven't done so already, download the folder called
 will need for these labs. Also, there is a file in that folder called
 **`ABDLabs.Rproj`**. [Double-click on this file to start R and
 RStudio.]{style="color:red"} If you start R from this file, it will
-automatically load some packages that will add some useful
-functionality, and it will tell R to look for files inside the `ABDLabs`
-folder. Both of these will let you skip some steps later.
+automatically tell R to look for files inside the `ABDLabs`
+folder. 
 
-You can also start R and Rstudio directly from the RStudio application.
+You can also start R and RStudio directly from the RStudio application.
 The icon for the application should look something like this:
 
 <left> <img src="formula_summaries/RStudio-Logo-flat.svg" width="150"/>
@@ -105,7 +104,7 @@ under the tab marked “Plots”.
 ## The Console
 
 When you start RStudio, you’ll see a corner of the window called the
-“Console”. By the default the console window is in the bottom left of
+“Console”. By default the console window is in the bottom left of
 the Rstudio screen.
 
 ![](formula_summaries/R_console.png){width="480"}
@@ -250,7 +249,7 @@ log(4, base = 10)
 ## Defining objects
 
 In R, we can store information of various sorts by assigning them to
-objects. For example, if we want to create a object called `x` and give
+objects. For example, if we want to create an object called `x` and give
 it a value of 4, we would write
 
 ```{r}
@@ -272,7 +271,7 @@ Objects in R can store more than just simple numbers. They can store
 lists of numbers, functions, graphics, etc., depending on what values
 get assigned to the object.
 
-We can always reassign a new value to a object. If we now tell R that
+We can always reassign a new value to an object. If we now tell R that
 `x` is equal to 32:
 
 ```{r}
@@ -311,7 +310,7 @@ we saw in the previous section, to chain the words with underscores (not
 hyphens!), as in `weights_before_hospital`. This convention is called
 "snake_case".
 
-Another solution to make separate words stand out in a object name is to
+Another solution to make separate words stand out in an object name is to
 vary the case: `weightsBeforeHospital`. This convention is called
 "camelCase" (capital letters = humps).
 
@@ -327,7 +326,7 @@ called "Kebab-case", dashes = skewers).
 One useful feature of R is the ability to sometimes apply functions to
 an entire collection of numbers. The technical term for a set of numbers
 is “vector”. For example, the following code will create a vector of
-five numbers:
+six numbers:
 
 ```{r}
 c(78, 85, 64, 54, 102, 98.6)
@@ -342,7 +341,7 @@ given in its arguments. To help you remember, you could think of the
 function `c()` meaning to “combine” some elements into a vector.
 
 Let’s add a little extra here to make the computer remember this vector.
-Let’s assign it to a object, called `temperatureF` (because these
+Let’s assign it to an object, called `temperatureF` (because these
 numbers are actually a set of temperatures in degrees Fahrenheit):
 
 ```{r}
@@ -502,7 +501,7 @@ a.  Open this script in RStudio.
 b.  Run most or all of the commands in R. Did you get the same answers
     as shown in the text?
 
-<br> 4. For each of the variables below, come up with a object name that
+<br> 4. For each of the variables below, come up with an object name that
 would be appropriate to use in R. Remember that camelCase and snake_case
 are usually good conventions. If an object name is already given, edit
 the name so that it will work appropriately in R.
