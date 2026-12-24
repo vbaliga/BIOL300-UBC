@@ -30,6 +30,8 @@ not require answer-key updates. Check with Vikram if unsure.
 - All "Learning Outcomes" retitled to "Learing Objectives" because outcomes
 aren't directly evaluated here.
 - Fix several broken links and wording ambiguities
+- Add more explicit guidance for `filter()` logic, with examples using `>`,
+`!=` and so on.
 
 ## Site materials developed with
 

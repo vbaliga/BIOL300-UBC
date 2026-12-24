@@ -554,13 +554,31 @@ This new data frame will include all the same columns as the original
 `female`. Note the differences between `summary(titanicDataFemalesOnly)`
 and what we saw when we ran `summary(titanicData)`.
 
-Note that the syntax within `filter()` requires a double equal sign:
-`==`. In R (and many other computer languages), the double equal sign
+Note that we used a double equal sign (`==`) rather than a single equal sign (`=`). In R (and many other computer languages), the double equal sign
 creates a statement that can be evaluated as `TRUE` or `FALSE`, whereas
 a single equal sign may change the value of the object to the value on
 the right-hand side of the equal sign. Here we are asking, for each
-individual, whether `sex` is `female`. We not assigning the value
+individual, whether `sex` is `female`. We are not assigning the value
 `female` to the variable `sex`. So we must use a double equal sign `==`.
+
+We can also use other operators to specify which rows to retain. For example, 
+try each of the following:
+
+```{r, eval=FALSE}
+filter(titanicData, age < 3)
+filter(titanicData, age >= 65)
+filter(titanicData, age >= 65 & passenger_class != "1st")
+filter(titanicData, age > 60 & age <= 65)
+```
+
+The first two examples select passengers based on the value of `age`. In both
+the third and fourth examples, `&` indicates that both conditions must be met.
+The third example selects passengers aged 65 or older who were not in `1st`
+class (`!=` means "not equal to"). The fourth example selects passengers who
+were older than 60 and no older than 65.
+
+When filtering by a variable, rows with missing values (e.g., `NA`) for that
+variable are excluded.
 
 <br>
 

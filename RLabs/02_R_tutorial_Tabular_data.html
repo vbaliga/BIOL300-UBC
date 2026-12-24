@@ -1129,15 +1129,31 @@ the data from females with the following command:</p>
 which <code>sex</code> was <code>female</code>. Note the differences
 between <code>summary(titanicDataFemalesOnly)</code> and what we saw
 when we ran <code>summary(titanicData)</code>.</p>
-<p>Note that the syntax within <code>filter()</code> requires a double
-equal sign: <code>==</code>. In R (and many other computer languages),
-the double equal sign creates a statement that can be evaluated as
-<code>TRUE</code> or <code>FALSE</code>, whereas a single equal sign may
-change the value of the object to the value on the right-hand side of
-the equal sign. Here we are asking, for each individual, whether
-<code>sex</code> is <code>female</code>. We not assigning the value
-<code>female</code> to the variable <code>sex</code>. So we must use a
-double equal sign <code>==</code>.</p>
+<p>Note that we used a double equal sign (<code>==</code>) rather than a
+single equal sign (<code>=</code>). In R (and many other computer
+languages), the double equal sign creates a statement that can be
+evaluated as <code>TRUE</code> or <code>FALSE</code>, whereas a single
+equal sign may change the value of the object to the value on the
+right-hand side of the equal sign. Here we are asking, for each
+individual, whether <code>sex</code> is <code>female</code>. We are not
+assigning the value <code>female</code> to the variable
+<code>sex</code>. So we must use a double equal sign
+<code>==</code>.</p>
+<p>We can also use other operators to specify which rows to retain. For
+example, try each of the following:</p>
+<div class="sourceCode" id="cb21"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" tabindex="-1"></a><span class="fu">filter</span>(titanicData, age <span class="sc">&lt;</span> <span class="dv">3</span>)</span>
+<span id="cb21-2"><a href="#cb21-2" tabindex="-1"></a><span class="fu">filter</span>(titanicData, age <span class="sc">&gt;=</span> <span class="dv">65</span>)</span>
+<span id="cb21-3"><a href="#cb21-3" tabindex="-1"></a><span class="fu">filter</span>(titanicData, age <span class="sc">&gt;=</span> <span class="dv">65</span> <span class="sc">&amp;</span> passenger_class <span class="sc">!=</span> <span class="st">&quot;1st&quot;</span>)</span>
+<span id="cb21-4"><a href="#cb21-4" tabindex="-1"></a><span class="fu">filter</span>(titanicData, age <span class="sc">&gt;</span> <span class="dv">60</span> <span class="sc">&amp;</span> age <span class="sc">&lt;=</span> <span class="dv">65</span>)</span></code></pre></div>
+<p>The first two examples select passengers based on the value of
+<code>age</code>. In both the third and fourth examples,
+<code>&amp;</code> indicates that both conditions must be met. The third
+example selects passengers aged 65 or older who were not in
+<code>1st</code> class (<code>!=</code> means “not equal to”). The
+fourth example selects passengers who were older than 60 and no older
+than 65.</p>
+<p>When filtering by a variable, rows with missing values (e.g.,
+<code>NA</code>) for that variable are excluded.</p>
 <p><br></p>
 </div>
 </div>
