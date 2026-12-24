@@ -535,7 +535,7 @@ the Titanic using only the information from females.
 The easiest way to do this is to use the `filter()` function from the
 package `dplyr`. `dplyr` is a package within the tidyverse, so make sure
 you have loaded `tidyverse` into R using `library()`. The line
-`libary(tidyverse)` only needs to be run once per session, and then you
+`library(tidyverse)` only needs to be run once per session, and then you
 can use any of the functions in the tidyverse packages, including
 `filter()`.
 
