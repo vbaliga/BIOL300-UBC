@@ -1208,13 +1208,24 @@ right-handed.</p></li>
 countries on Earth. Each row is a country, and each column contains a
 variable.</p>
 <ol style="list-style-type: lower-alpha">
-<li><p>Use <code>read.csv()</code> to read the data from this file into
-a data frame called <code>countries</code>.</p></li>
-<li><p>Use <code>summary()</code> to get a quick description of this
-data set. What are the first three variables?</p></li>
+<li><p>To illustrate why <code>stringsAsFactors</code> is important, we
+will read this data set twice. First, use <code>read.csv()</code> with
+<code>stringsAsFactors = TRUE</code> to read the data from this file
+into a data frame called <code>countries</code>. Second, use
+<code>read.csv()</code> but with <code>stringsAsFactors = FALSE</code>
+(which is the default) to read the data again. This time, save it as an
+object called <code>countries_noFactors</code>.</p></li>
+<li><p>Use <code>summary()</code> to get a quick description of
+<code>countries</code> and then use it again to get a description of
+<code>countries_noFactors</code>. Across the two summaries, what parts
+look the same? What parts seem different? Do these differences seem to
+correspond to the type of data within a variable?</p></li>
 <li><p>Using the output of <code>summary()</code>, how many countries
-are from Asia in this data set?</p></li>
-<li><p>What kinds of variables (i.e., categorical or numerical) are
+are from Asia in this data set? Which of the two summaries allows you to
+answer this question directly, and why?</p></li>
+<li><p>Going forward, use only <code>countries</code> (the version where
+it was imported with <code>stringsAsFactors = TRUE</code>). What kinds
+of variables (i.e., categorical or numerical) are
 <code>continent</code>,
 <code>cell_phone_subscriptions_per_100_people_2012</code>,
 <code>total_population_in_thousands_2015</code> and

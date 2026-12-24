@@ -636,17 +636,25 @@ d.  Use the `summary()` function to determine the proportion of people
 contains information about all the countries on Earth. Each row is a
 country, and each column contains a variable.
 
-a.  Use `read.csv()` to read the data from this file into a data frame
-    called `countries`.
+a.  To illustrate why `stringsAsFactors` is important, we will read this data
+    set twice. First, use `read.csv()` with `stringsAsFactors = TRUE` to read 
+    the data from this file into a data frame called `countries`. Second, use
+    `read.csv()` but with `stringsAsFactors = FALSE` (which is the default) 
+    to read the data again. This time, save it as an object called 
+    `countries_noFactors`.
 
-b.  Use `summary()` to get a quick description of this data set. What
-    are the first three variables?
+b.  Use `summary()` to get a quick description of `countries` and then use it
+    again to get a description of `countries_noFactors`. Across the two 
+    summaries, what parts look the same? What parts seem different? Do these 
+    differences seem to correspond to the type of data within a variable?
 
-c.  Using the output of `summary()`, how many countries are from Asia in
-    this data set?
+c.   Using the output of `summary()`, how many countries are from Asia in this 
+    data set? Which of the two summaries allows you to answer this question 
+    directly, and why? 
 
-d.  What kinds of variables (i.e., categorical or numerical) are
-    `continent`, `cell_phone_subscriptions_per_100_people_2012`,
+d.  Going forward, use only `countries` (the version where it was imported with
+    `stringsAsFactors = TRUE`). What kinds of variables (i.e., categorical or 
+    numerical) are `continent`, `cell_phone_subscriptions_per_100_people_2012`,
     `total_population_in_thousands_2015` and
     `fines_for_tobacco_advertising_2014`? (Don't go by their variable
     names – look at the data in the summary results to decide.)

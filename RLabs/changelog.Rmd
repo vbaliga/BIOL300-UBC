@@ -28,10 +28,13 @@ not require answer-key updates. Check with Vikram if unsure.
 ## Key changes
 - Ironing out small issues discovered in 2026W1, in prep for 2026W2
 - All "Learning Outcomes" retitled to "Learing Objectives" because outcomes
-aren't directly evaluated here.
+  aren't directly evaluated here.
 - Fix several broken links and wording ambiguities
-- Add more explicit guidance for `filter()` logic, with examples using `>`,
-`!=` and so on.
+- Lab 2: Add more explicit guidance for `filter()` logic, with examples using 
+  `>`, `!=` and so on.
+- Lab 2: Add more direct examination of `stringsAsFactors`, including a 
+  a comparison of `TRUE` and `FALSE` outcome
+- Typos...many typos
 
 ## Site materials developed with
 
